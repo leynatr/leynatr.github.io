@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Leyna Tran | About</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Neuton:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="images/brown%20cat%20icon.png">
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      color: #333;
+      font-family: "Lato", sans-serif;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+      font-family: "Neuton", serif;
+    }
+
+    nav {
+      position: absolute;
+      z-index: 1;
+      top: 24px;
+      right: 24px;
+      display: flex;
+      justify-content: flex-end;
+      gap: 12px;
+    }
+
+    nav a {
+      padding: 10px 16px;
+      color: #754747;
+      text-decoration: none;
+      border-radius: 999px;
+      transition: background-color 150ms ease, color 150ms ease;
+    }
+
+    nav a:hover,
+    nav a:focus-visible {
+      color: #fffaf0;
+      background: #fa610e;
+      border-radius: 999px;
+    }
+
+    .about-layout {
+      display: grid;
+      min-height: 100vh;
+      grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.28fr);
+    }
+
+    .portrait-panel {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 28px;
+      padding: 40px;
+      background: #feed9f;
+    }
+
+    .portrait-headshot {
+      width: min(100%, 420px);
+      margin: 0;
+    }
+
+    .portrait-headshot img {
+      display: block;
+      width: 100%;
+      max-height: 70vh;
+      object-fit: contain;
+    }
+
+    .about-copy {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: clamp(40px, 8vw, 112px);
+      background: #fffaf0;
+    }
+
+    h1 {
+      margin: 0;
+      color: #fa610e;
+      font-size: clamp(2.75rem, 6vw, 5.5rem);
+      letter-spacing: 0.04em;
+      line-height: 1;
+      text-transform: uppercase;
+    }
+
+    p {
+      max-width: 34rem;
+      margin: 28px 0 0;
+      font-size: clamp(1rem, 2vw, 1.2rem);
+      line-height: 1.7;
+    }
+
+    .about-details {
+      display: grid;
+      width: min(100%, 420px);
+      gap: 24px;
+    }
+
+    .detail-row {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .detail-icon {
+      display: grid;
+      width: 42px;
+      height: 42px;
+      flex: 0 0 auto;
+      border-radius: 50%;
+      color: #a83b17;
+      background: #fffaf0;
+      place-items: center;
+    }
+
+    .detail-row:nth-child(2) .detail-icon {
+      background: #c6d98b;
+    }
+
+    .detail-icon svg {
+      width: 22px;
+      height: 22px;
+    }
+
+    .detail-row p {
+      margin: 0;
+      font-size: 1.05rem;
+      line-height: 1.45;
+    }
+
+    .detail-row strong,
+    .detail-row p > span {
+      display: block;
+    }
+
+    .detail-row p > span {
+      color: #754747;
+    }
+
+    @media (max-width: 700px) {
+      nav {
+        gap: 8px;
+      }
+
+      nav a {
+        padding: 9px 12px;
+      }
+
+      .about-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .portrait-panel {
+        min-height: 0;
+        padding: 72px 24px 24px;
+        gap: 24px;
+      }
+
+      .portrait-headshot {
+        width: min(70%, 300px);
+      }
+
+      .portrait-headshot img {
+        max-height: 35vh;
+      }
+
+      .about-copy {
+        min-height: 45vh;
+        padding: 48px 32px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="about.html" aria-current="page">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <main class="about-layout">
+    <section class="portrait-panel" aria-label="Portrait and personal details">
+      <figure class="portrait-headshot">
+        <img src="images/P1220783.png" alt="Headshot of Leyna Tran">
+      </figure>
+      <div class="about-details" aria-label="About details">
+        <div class="detail-row">
+          <span class="detail-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" aria-hidden="true">
+              <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" />
+              <circle cx="12" cy="10" r="2.5" />
+            </svg>
+          </span>
+          <p><strong>Location</strong><span>Chicago, IL</span></p>
+        </div>
+        <div class="detail-row">
+          <span class="detail-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" aria-hidden="true">
+              <path d="m2 9 10-5 10 5-10 5L2 9Z" />
+              <path d="M6 11v5c3.5 3 8.5 3 12 0v-5M22 9v6" />
+            </svg>
+          </span>
+          <p><strong>Education</strong><span>B.S. Statistics · University of Illinois at Urbana-Champaign</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-copy" aria-labelledby="about-heading">
+      <h1 id="about-heading">About Me</h1>
+      <p>
+        Hi! I'm Leyna (pronounced "lee-nah") and I'm a software engineer 
+        working in the financial services industry. I recently graduated from the 
+        University of Illinois at Urbana-Champaign where I was able to 
+        try clubs, research, courses, and internships that led me to 
+        discover software development, which I had never considered before 
+        I started college. I found that I loved learning about 
+        architecture and design patterns, and I loved collaborating with diverse teams 
+        to bring energy and creativity to big problems.
+        <br><br>
+        In my free time, I enjoy reading, trying out new dance classes, and spending 
+        time with friends and family. I'm passionate about civic engagement and
+        health equity, so I enjoy volunteering in my community.
+        <br><br>
+        Although I'm no longer a student, I still love to learn and will always 
+        be curious. I'm excited to continue growing as a software engineer!
+      </p>
+    </section>
+  </main>
+</body>
+</html>
